@@ -1,0 +1,462 @@
+html, body, #container
+{
+   width: 100%;
+   height: 100%;
+}
+body
+{
+   background-color: #FFFFFF;
+   color: #000000;
+   font-family: Arial;
+   font-weight: normal;
+   font-size: 13px;
+   line-height: 1.1875;
+   margin: 0;
+   padding: 0;
+}
+#wb_Image1
+{
+   vertical-align: top;
+}
+#Image1
+{
+   border: 1px solid transparent;
+   border-radius: 0px;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#Banner1
+{
+   background-image: linear-gradient(to top, #90C9EC 0%, #0963AD 100%);
+   border: 1px solid #0963AD;
+   border-radius: 0px;
+   color: #FFFFFF;
+   font-family: Arial;
+   font-weight: bold;
+   font-style: normal;
+   font-size: 27px;
+   text-decoration: none;
+   text-align: center;
+   margin: 0;
+}
+#Banner1 span
+{
+   display: block;
+   height: 27px;
+   margin: 20px 0 20px 0 ;
+}
+#Banner1 .single-char
+{
+   float: left;
+}
+#Banner1 div
+{
+   display: inline-block;
+   text-align: center;
+}
+.Banner1_ShowAnimation
+{
+   animation:  1000ms linear 0s 1 normal both;
+}
+.Banner1_HideAnimation
+{
+}
+#TextArt1
+{
+   border-width: 0;
+   vertical-align: top;
+}
+#TextArt1
+{
+   filter: drop-shadow(1px 1px 0px rgba(145,58,0,0.20)) drop-shadow(2px 2px 0px rgba(145,58,0,0.20));
+}
+#wb_Image2
+{
+   vertical-align: top;
+}
+#Image2
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Image3
+{
+   vertical-align: top;
+}
+#Image3
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#TextArt2
+{
+   border-width: 0;
+   vertical-align: top;
+}
+#TextArt2
+{
+   filter: drop-shadow(3px 3px 0px rgba(153,153,153,0.20));
+}
+#TextArt3
+{
+   border-width: 0;
+   vertical-align: top;
+}
+#TextArt3
+{
+   filter: drop-shadow(4px 4px 0px rgba(173,173,255,0.20));
+}
+#TextArt4
+{
+   border-width: 0;
+   vertical-align: top;
+}
+#TextArt4
+{
+   filter: drop-shadow(1px 1px 0px rgba(145,58,0,0.20)) drop-shadow(2px 2px 0px rgba(145,58,0,0.20));
+}
+#TextArt5
+{
+   border-width: 0;
+   vertical-align: top;
+}
+#TextArt5
+{
+   filter: drop-shadow(1px 1px 0px rgba(145,58,0,0.20)) drop-shadow(2px 2px 0px rgba(145,58,0,0.20));
+}
+#TextArt6
+{
+   border-width: 0;
+   vertical-align: top;
+}
+#TextArt6
+{
+   filter: drop-shadow(3px 3px 0px rgba(153,153,153,0.20));
+}
+#TextArt7
+{
+   border-width: 0;
+   vertical-align: top;
+}
+#TextArt7
+{
+   filter: drop-shadow(4px 4px 0px rgba(173,173,255,0.20));
+}
+#TextArt8
+{
+   border-width: 0;
+   vertical-align: top;
+}
+#TextArt8
+{
+   filter: drop-shadow(4px 4px 0px rgba(173,173,255,0.20));
+}
+#wb_TextArt7
+{
+   position: absolute;
+   left: 410px;
+   top: 390px;
+   width: 220px;
+   height: 130px;
+   visibility: hidden;
+   z-index: 11;
+}
+#TextArt4
+{
+   width: 430px;
+   height: 254px;
+}
+#wb_TextArt8
+{
+   position: absolute;
+   left: 280px;
+   top: 340px;
+   width: 580px;
+   height: 270px;
+   z-index: 12;
+}
+#TextArt5
+{
+   width: 430px;
+   height: 284px;
+}
+#TextArt6
+{
+   width: 533px;
+   height: 278px;
+}
+#Banner1
+{
+   position: absolute;
+   left: 130px;
+   top: 50px;
+   width: 560px;
+   height: 72px;
+   z-index: 2;
+}
+#TextArt7
+{
+   width: 220px;
+   height: 130px;
+}
+#wb_Image1
+{
+   position: absolute;
+   left: 0px;
+   top: 0px;
+   width: 1538px;
+   height: 1362px;
+   z-index: 1;
+}
+#TextArt8
+{
+   width: 580px;
+   height: 270px;
+}
+#wb_Image2
+{
+   position: absolute;
+   left: 59px;
+   top: 1175px;
+   width: 200px;
+   height: 131px;
+   z-index: 4;
+}
+#wb_Image3
+{
+   position: absolute;
+   left: 1280px;
+   top: 1196px;
+   width: 189px;
+   height: 124px;
+   z-index: 5;
+}
+#wb_TextArt1
+{
+   position: absolute;
+   left: 205px;
+   top: 780px;
+   width: 206px;
+   height: 92px;
+   visibility: hidden;
+   z-index: 3;
+}
+#wb_TextArt2
+{
+   position: absolute;
+   left: 760px;
+   top: 150px;
+   width: 226px;
+   height: 140px;
+   visibility: hidden;
+   z-index: 6;
+}
+#wb_TextArt3
+{
+   position: absolute;
+   left: 470px;
+   top: 390px;
+   width: 156px;
+   height: 100px;
+   visibility: hidden;
+   z-index: 7;
+}
+#wb_TextArt4
+{
+   position: absolute;
+   left: 90px;
+   top: 180px;
+   width: 430px;
+   height: 254px;
+   visibility: hidden;
+   z-index: 8;
+}
+#TextArt1
+{
+   width: 206px;
+   height: 92px;
+}
+#wb_TextArt5
+{
+   position: absolute;
+   left: 90px;
+   top: 180px;
+   width: 430px;
+   height: 284px;
+   z-index: 9;
+}
+#TextArt2
+{
+   width: 226px;
+   height: 140px;
+}
+#wb_TextArt6
+{
+   position: absolute;
+   left: 760px;
+   top: 150px;
+   width: 533px;
+   height: 278px;
+   z-index: 10;
+}
+#TextArt3
+{
+   width: 156px;
+   height: 100px;
+}
+@media only screen and (max-width: 600px)
+{
+body
+{
+   background-color: #FFFFFF;
+   background-image: none;
+}
+#BuildWith1
+{
+   left: 282px;
+   top: 528px;
+   width: 35px;
+   height: 12px;
+   visibility: visible;
+   display: inline;
+}
+#wb_Image1
+{
+   left: 0px;
+   top: 0px;
+   width: 600px;
+   height: 820px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image1
+{
+   padding: 0;
+}
+#Banner1
+{
+   left: 19px;
+   top: 16px;
+   visibility: visible;
+   display: block;
+   margin: 0;
+}
+#Banner1 span
+{
+   height: 27px;
+   margin: 22px 0 22px 0 ;
+}
+#wb_TextArt1
+{
+   left: 20px;
+   top: 110px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#wb_Image2
+{
+   left: 30px;
+   top: 740px;
+   width: 80px;
+   height: 52px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image2
+{
+   padding: 0;
+}
+#wb_Image3
+{
+   left: 490px;
+   top: 740px;
+   width: 75px;
+   height: 49px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image3
+{
+   padding: 0;
+}
+#wb_TextArt2
+{
+   left: 360px;
+   top: 100px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#wb_TextArt3
+{
+   left: 200px;
+   top: 192px;
+   visibility: hidden;
+   display: none;
+   margin: 0;
+}
+#wb_TextArt4
+{
+   left: 36px;
+   top: 72px;
+   visibility: hidden;
+   display: none;
+   margin: 0;
+}
+#wb_TextArt5
+{
+   left: 36px;
+   top: 72px;
+   visibility: hidden;
+   display: none;
+   margin: 0;
+}
+#wb_TextArt6
+{
+   left: 420px;
+   top: 440px;
+   visibility: hidden;
+   display: none;
+   margin: 0;
+}
+#wb_TextArt7
+{
+   left: 120px;
+   top: 202px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#wb_TextArt8
+{
+   left: 30px;
+   top: 320px;
+   visibility: hidden;
+   display: none;
+   margin: 0;
+}
+}
+html, body { margin: 0; padding: 0; overflow-x: hidden; background: #000; }

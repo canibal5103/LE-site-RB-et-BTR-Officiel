@@ -1,0 +1,185 @@
+html, body, #container
+{
+   width: 100%;
+   height: 100%;
+}
+body
+{
+   background-color: #FFFFFF;
+   color: #000000;
+   font-family: Arial;
+   font-weight: normal;
+   font-size: 13px;
+   line-height: 1.1875;
+   margin: 0;
+   padding: 0;
+}
+#wb_Text1 
+{
+   background-color: transparent;
+   background-image: none;
+   border: 0px solid #000000;
+   border-radius: 0px;
+   padding: 0;
+   margin: 0;
+   text-align: right;
+}
+#wb_Text1 div
+{
+   text-align: right;
+}
+#wb_Text2 
+{
+   background-color: transparent;
+   background-image: none;
+   border: 0px solid #000000;
+   border-radius: 0px;
+   padding: 0;
+   margin: 0;
+   text-align: center;
+}
+#wb_Text2 div
+{
+   text-align: center;
+}
+#wb_Image2
+{
+   vertical-align: top;
+}
+#Image2
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Image4
+{
+   vertical-align: top;
+}
+#Image4
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Text1
+{
+   position: absolute;
+   left: 10px;
+   top: 58px;
+   width: 960px;
+   height: 48px;
+   text-align: right;
+   z-index: 0;
+}
+#wb_Text2
+{
+   position: absolute;
+   left: 110px;
+   top: 192px;
+   width: 1290px;
+   height: 1502px;
+   text-align: center;
+   z-index: 1;
+}
+#wb_Image2
+{
+   position: absolute;
+   left: 1305px;
+   top: 2012px;
+   width: 142px;
+   height: 93px;
+   z-index: 2;
+}
+#wb_Image4
+{
+   position: absolute;
+   left: 40px;
+   top: 1940px;
+   width: 230px;
+   height: 151px;
+   z-index: 3;
+}
+@media only screen and (max-width: 1499px)
+{
+body
+{
+   background-color: #FFFFFF;
+   background-image: none;
+}
+#wb_Text1
+{
+   left: 267px;
+   top: 30px;
+   width: 490px;
+   height: 48px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#wb_Text1
+{
+   margin: 0;
+   padding: 0;
+}
+#wb_Text2
+{
+   left: 42px;
+   top: 131px;
+   width: 848px;
+   height: 1907px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#wb_Text2
+{
+   margin: 0;
+   padding: 0;
+}
+#wb_Image2
+{
+   left: 197px;
+   top: 2013px;
+   width: 153px;
+   height: 100px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image2
+{
+   padding: 0;
+}
+#wb_Image4
+{
+   left: 40px;
+   top: 2010px;
+   width: 157px;
+   height: 103px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image4
+{
+   padding: 0;
+}
+}
+  html, body { max-width: 100%; overflow-x: hidden; }
+  img, video, iframe { max-width: 100%; height: auto; }
+  @media (max-width: 768px) {
+    #wb_container, .wb_container { width: 100% !important; }
+  }

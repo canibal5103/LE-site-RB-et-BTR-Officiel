@@ -1,0 +1,329 @@
+html, body, #container
+{
+   width: 100%;
+   height: 100%;
+}
+body
+{
+   background-color: #FFFFFF;
+   color: #000000;
+   font-family: Arial;
+   font-weight: normal;
+   font-size: 13px;
+   line-height: 1.1875;
+   margin: 0;
+   padding: 0;
+}
+#wb_Image1
+{
+   vertical-align: top;
+}
+#Image1
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Image2
+{
+   vertical-align: top;
+}
+#Image2
+{
+   border: 20px solid #FFFFFF;
+   border-image-source: url('images/wood-1.png');
+   border-image-slice: 20;
+   border-image-width: 20px;
+   border-image-repeat: stretch;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#MediaPlayer1
+{
+   box-sizing: border-box;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+   border: 0px solid #DDDDDD;
+   border-radius: 0px;
+}
+#wb_Image3
+{
+   vertical-align: top;
+}
+#Image3
+{
+   border: 20px solid #FFFFFF;
+   border-image-source: url('images/wood-1.png');
+   border-image-slice: 20;
+   border-image-width: 20px;
+   border-image-repeat: stretch;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Text1 
+{
+   background-color: transparent;
+   background-image: none;
+   border: 20px solid #FFFFFF;
+   border-image-source: url('images/wood-1.png');
+   border-image-slice: 20;
+   border-image-width: 20px;
+   border-image-repeat: stretch;
+   border-radius: 0px;
+   padding: 0;
+   margin: 0;
+   text-align: center;
+}
+#wb_Text1 div
+{
+   text-align: center;
+}
+#TextArt1
+{
+   border-width: 0;
+   vertical-align: top;
+}
+#TextArt1
+{
+   filter: drop-shadow(4px 4px 0px rgba(145,58,0,0.20));
+}
+#wb_Image4
+{
+   vertical-align: top;
+}
+#Image4
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Image5
+{
+   vertical-align: top;
+}
+#Image5
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_MediaPlayer1
+{
+   position: absolute;
+   left: 359px;
+   top: 710px;
+   width: 790px;
+   height: 70px;
+   z-index: 2;
+}
+#wb_Text1
+{
+   position: absolute;
+   left: 790px;
+   top: 470px;
+   width: 376px;
+   height: 116px;
+   text-align: center;
+   z-index: 4;
+}
+#wb_Image1
+{
+   position: absolute;
+   left: 0px;
+   top: 0px;
+   width: 1510px;
+   height: 1450px;
+   z-index: 0;
+}
+#wb_Image2
+{
+   position: absolute;
+   left: 425px;
+   top: 30px;
+   width: 650px;
+   height: 380px;
+   z-index: 1;
+}
+#wb_Image3
+{
+   position: absolute;
+   left: 310px;
+   top: 424px;
+   width: 416px;
+   height: 249px;
+   z-index: 3;
+}
+#wb_Image4
+{
+   position: absolute;
+   left: 30px;
+   top: 1281px;
+   width: 168px;
+   height: 110px;
+   z-index: 6;
+}
+#wb_Image5
+{
+   position: absolute;
+   left: 1280px;
+   top: 1300px;
+   width: 155px;
+   height: 101px;
+   z-index: 7;
+}
+#wb_TextArt1
+{
+   position: absolute;
+   left: 415px;
+   top: 890px;
+   width: 671px;
+   height: 319px;
+   z-index: 5;
+}
+#TextArt1
+{
+   width: 671px;
+   height: 319px;
+}
+@media only screen and (max-width: 600px)
+{
+body
+{
+   background-color: #FFFFFF;
+   background-image: none;
+}
+#wb_Image1
+{
+   left: 0px;
+   top: 0px;
+   width: 1024px;
+   height: 1120px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image1
+{
+   padding: 0;
+}
+#wb_Image2
+{
+   left: 130px;
+   top: 30px;
+   width: 179px;
+   height: 117px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image2
+{
+   padding: 0;
+}
+#wb_MediaPlayer1
+{
+   left: 242px;
+   top: 484px;
+   width: 539px;
+   height: 47px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#wb_Image3
+{
+   left: 160px;
+   top: 290px;
+   width: 283px;
+   height: 169px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image3
+{
+   padding: 0;
+}
+#wb_Text1
+{
+   left: 480px;
+   top: 296px;
+   width: 376px;
+   height: 116px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#wb_Text1
+{
+   margin: 0;
+   padding: 0;
+}
+#wb_TextArt1
+{
+   left: 170px;
+   top: 680px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#wb_Image4
+{
+   left: 20px;
+   top: 869px;
+   width: 114px;
+   height: 74px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image4
+{
+   padding: 0;
+}
+#wb_Image5
+{
+   left: 869px;
+   top: 882px;
+   width: 105px;
+   height: 68px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image5
+{
+   padding: 0;
+}
+}
+html, body { margin: 0; padding: 0; overflow-x: hidden; background: #000; }

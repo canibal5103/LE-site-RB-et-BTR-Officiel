@@ -1,0 +1,9 @@
+﻿<svg class="page-eclairs" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <polyline class="gros" points="520,0 490,120 540,160 470,300 530,340 450,500 520,540 440,700 500,740 460,860 490,900 470,1000"></polyline>
+  <polyline class="petit rouge" style="animation-delay:.4s" points="90,0 70,150 120,190 60,330 110,370 50,520"></polyline>
+  <polyline class="petit rouge" style="animation-delay:1.7s" points="240,0 220,110 265,150 215,260 255,300 210,400"></polyline>
+  <polyline class="petit rouge" style="animation-delay:2.9s" points="150,1000 170,860 125,820 175,700 135,660 180,560"></polyline>
+  <polyline class="petit violet" style="animation-delay:1s" points="910,0 930,150 880,190 940,330 890,370 950,520"></polyline>
+  <polyline class="petit violet" style="animation-delay:2.3s" points="760,0 780,110 735,150 785,260 745,300 790,400"></polyline>
+  <polyline class="petit violet" style="animation-delay:3.4s" points="850,1000 830,860 875,820 825,700 865,660 820,560"></polyline>
+</svg>

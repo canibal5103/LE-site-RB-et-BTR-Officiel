@@ -1,0 +1,261 @@
+html, body, #container
+{
+   width: 100%;
+   height: 100%;
+}
+body
+{
+   background-color: #FFFFFF;
+   color: #000000;
+   font-family: Arial;
+   font-weight: normal;
+   font-size: 13px;
+   line-height: 1.1875;
+   margin: 0;
+   padding: 0;
+}
+#TextArt1
+{
+   border-width: 0;
+   vertical-align: top;
+}
+#TextArt1
+{
+   filter: drop-shadow(4px 4px 0px rgba(173,173,255,0.20));
+}
+#wb_Image1
+{
+   vertical-align: top;
+}
+#Image1
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Text1 
+{
+   background-color: transparent;
+   background-image: none;
+   border: 20px solid #FFFFFF;
+   border-image-source: url('images/wood-1.png');
+   border-image-slice: 20;
+   border-image-width: 20px;
+   border-image-repeat: stretch;
+   border-radius: 0px;
+   padding: 0;
+   margin: 0;
+   text-align: center;
+}
+#wb_Text1 div
+{
+   text-align: center;
+}
+#wb_Image2
+{
+   vertical-align: top;
+}
+#Image2
+{
+   border: 0px solid #000000;
+   border-radius: 0px;
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+   left: 0;
+   top: 0;
+   width: 100%;
+   height: 100%;
+}
+#wb_Text1
+{
+   position: absolute;
+   left: 20px;
+   top: 563px;
+   width: 1420px;
+   height: 483px;
+   text-align: center;
+   z-index: 3;
+}
+#wb_Image1
+{
+   position: absolute;
+   left: 40px;
+   top: 1212px;
+   width: 180px;
+   height: 118px;
+   z-index: 2;
+}
+#nPseudo
+{
+   width: 100%;
+   padding: 10px;
+   margin-bottom: 10px;
+   box-sizing: border-box;
+   border: 1px solid #999;
+   border-radius: 4px;
+   font-size: 15px;
+}
+#wb_Image2
+{
+   position: absolute;
+   left: 1310px;
+   top: 1100px;
+   width: 170px;
+   height: 112px;
+   z-index: 4;
+}
+#rPseudo
+{
+   width: 100%;
+   padding: 10px;
+   margin-bottom: 10px;
+   box-sizing: border-box;
+   border: 1px solid #999;
+   border-radius: 4px;
+   font-size: 15px;
+}
+#nTitre
+{
+   width: 100%;
+   padding: 10px;
+   margin-bottom: 10px;
+   box-sizing: border-box;
+   border: 1px solid #999;
+   border-radius: 4px;
+   font-size: 15px;
+}
+#Html1
+{
+   position: absolute;
+   left: 8px;
+   top: 9px;
+   width: 942px;
+   height: 491px;
+   z-index: 0;
+}
+#rTexte
+{
+   width: 100%;
+   padding: 10px;
+   margin-bottom: 10px;
+   box-sizing: border-box;
+   border: 1px solid #999;
+   border-radius: 4px;
+   font-size: 15px;
+}
+#wb_TextArt1
+{
+   position: absolute;
+   left: 980px;
+   top: 70px;
+   width: 210px;
+   height: 150px;
+   z-index: 1;
+}
+#nTexte
+{
+   width: 100%;
+   padding: 10px;
+   margin-bottom: 10px;
+   box-sizing: border-box;
+   border: 1px solid #999;
+   border-radius: 4px;
+   font-size: 15px;
+}
+#forum
+{
+   width: 100%;
+   max-width: 1500px;
+   margin: 20px auto;
+   font-family: "Arial,sans-serif";
+   background: #fff;
+   border: 3px solid #e60012;
+   border-radius: 12px;
+   padding: 25px;
+   box-sizing: border-box;
+}
+#TextArt1
+{
+   width: 210px;
+   height: 150px;
+}
+@media only screen and (max-width: 600px)
+{
+body
+{
+   background-color: #FFFFFF;
+   background-image: none;
+}
+#Html1
+{
+   left: 3px;
+   top: 3px;
+   width: 376px;
+   height: 196px;
+   visibility: visible;
+   display: inline;
+}
+#wb_TextArt1
+{
+   left: 360px;
+   top: 70px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#wb_Image1
+{
+   left: 30px;
+   top: 900px;
+   width: 72px;
+   height: 47px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image1
+{
+   padding: 0;
+}
+#wb_Text1
+{
+   left: 3px;
+   top: 260px;
+   width: 544px;
+   height: 584px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#wb_Text1
+{
+   margin: 0;
+   padding: 0;
+}
+#wb_Image2
+{
+   left: 500px;
+   top: 907px;
+   width: 68px;
+   height: 40px;
+   visibility: visible;
+   display: inline;
+   margin: 0;
+}
+#Image2
+{
+   padding: 0;
+}
+}
+  html, body { max-width: 100%; overflow-x: hidden; }
+  img, video, iframe { max-width: 100%; height: auto; }
+  @media (max-width: 768px) {
+    #wb_container, .wb_container { width: 100% !important; }
+  }
