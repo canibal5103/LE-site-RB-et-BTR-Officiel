@@ -37,7 +37,7 @@ body
 #Image2
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('Images/framed-corners-5.png');
+   border-image-source: url('images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
@@ -56,7 +56,7 @@ body
 #Image3
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('Images/framed-corners-5.png');
+   border-image-source: url('images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
@@ -75,7 +75,7 @@ body
 #Image4
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('Images/framed-corners-5.png');
+   border-image-source: url('images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
