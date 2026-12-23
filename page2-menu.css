@@ -50,7 +50,7 @@ a:hover
    border-right-color: #FFFFFF;
    border-bottom-color: #FFFFFF;
    border-left-color: #FFFFFF;
-   border-image-source: url('images/shadow-white.png');
+   border-image-source: url('Images/shadow-white.png');
    border-image-slice: 15 22 22 15;
    border-image-width: 15px 22px 22px 15px;
    border-image-repeat: stretch;
@@ -132,7 +132,7 @@ a:hover
 #Image5
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('images/framed-corners-5.png');
+   border-image-source: url('Images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
@@ -151,7 +151,7 @@ a:hover
 #Image6
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('images/framed-corners-5.png');
+   border-image-source: url('Images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
@@ -179,7 +179,7 @@ a:hover
 #Image7
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('images/framed-corners-5.png');
+   border-image-source: url('Images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;

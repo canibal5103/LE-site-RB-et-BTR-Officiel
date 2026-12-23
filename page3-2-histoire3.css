@@ -33,11 +33,11 @@ body
 #wb_Text2 
 {
    background-color: transparent;
-   background-image: url('images/page3-2-histoire3_Text2_bkgrnd.png');
+   background-image: url('Images/page3-2-histoire3_Text2_bkgrnd.png');
    background-repeat: repeat;
    background-position: left top;
    border: 20px solid #FFFFFF;
-   border-image-source: url('images/wood-1.png');
+   border-image-source: url('Images/wood-1.png');
    border-image-slice: 20;
    border-image-width: 20px;
    border-image-repeat: stretch;
@@ -67,11 +67,11 @@ body
 #wb_Text3 
 {
    background-color: transparent;
-   background-image: url('images/page3-2-histoire3_Text3_bkgrnd.png');
+   background-image: url('Images/page3-2-histoire3_Text3_bkgrnd.png');
    background-repeat: repeat;
    background-position: left top;
    border: 20px solid #FFFFFF;
-   border-image-source: url('images/wood-1.png');
+   border-image-source: url('Images/wood-1.png');
    border-image-slice: 20;
    border-image-width: 20px;
    border-image-repeat: stretch;
@@ -87,11 +87,11 @@ body
 #wb_Text4 
 {
    background-color: transparent;
-   background-image: url('images/page3-2-histoire3_Text4_bkgrnd.png');
+   background-image: url('Images/page3-2-histoire3_Text4_bkgrnd.png');
    background-repeat: repeat;
    background-position: left top;
    border: 20px solid #FFFFFF;
-   border-image-source: url('images/wood-1.png');
+   border-image-source: url('Images/wood-1.png');
    border-image-slice: 20;
    border-image-width: 20px;
    border-image-repeat: stretch;

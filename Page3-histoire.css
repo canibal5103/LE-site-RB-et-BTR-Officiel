@@ -45,7 +45,7 @@ body
 #Layer2
 {
    background-color: transparent;
-   background-image: url('images/fond de page 2.jpg');
+   background-image: url('Images/fond de page 2.jpg');
    background-repeat: repeat;
    background-position: left top;
    border-radius: 0px;
@@ -113,7 +113,7 @@ body
 #Image8
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('images/framed-corners-5.png');
+   border-image-source: url('Images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
@@ -132,7 +132,7 @@ body
 #Image10
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('images/framed-corners-5.png');
+   border-image-source: url('Images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
@@ -151,7 +151,7 @@ body
 #Image11
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('images/framed-corners-5.png');
+   border-image-source: url('Images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
@@ -170,7 +170,7 @@ body
 #Image12
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('images/framed-corners-5.png');
+   border-image-source: url('Images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
@@ -189,7 +189,7 @@ body
 #Image13
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('images/framed-corners-5.png');
+   border-image-source: url('Images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
@@ -208,7 +208,7 @@ body
 #Image14
 {
    border: 39px solid #FFFFFF;
-   border-image-source: url('images/framed-corners-5.png');
+   border-image-source: url('Images/framed-corners-5.png');
    border-image-slice: 39;
    border-image-width: 39px;
    border-image-repeat: stretch;
