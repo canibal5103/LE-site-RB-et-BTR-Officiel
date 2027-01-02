@@ -96,3 +96,6 @@ h6, .h6
    --color: #FFFF00;
    background-color: transparent;
 }
+@media only screen and (max-width: 600px)
+{
+}
